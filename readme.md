@@ -1,9 +1,9 @@
-# Reporte de Regresión: Ingreso vs Educación
+# Reporte de Regresión: Ingreso vs Educación en el Sector Minero
 
-Este reporte explica de manera sencilla la relación entre los años de educación formal y el ingreso mensual neto, basado en el análisis de los datos.
+Este reporte explica de manera sencilla la relación entre los años de educación formal y el ingreso mensual neto de los trabajadores en el **sector minero**, basado en el análisis de los datos.
 
 ## ¿De qué trata esta regresión?
-El objetivo de este análisis es entender cómo influye la educación en los ingresos de las personas. Específicamente, buscamos responder a la pregunta: **¿Cuánto aumenta el ingreso mensual por cada año adicional de educación?**
+El objetivo de este análisis es entender cómo influye la educación en los ingresos de las personas que laboran en el **sector minero**. Específicamente, buscamos responder a la pregunta: **¿Cuánto aumenta el ingreso mensual por cada año adicional de educación?**
 
 Para esto, se utilizó un modelo de regresión lineal simple, donde:
 - **Variable Independiente (X):** Años de Educación Formal (`Años de Educación`).
